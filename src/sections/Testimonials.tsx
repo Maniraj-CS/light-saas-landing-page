@@ -100,7 +100,7 @@ export const Testimonials = () => {
 							ease: "linear",
 							repeatType: "loop"
 						}}
-						className="flex flex-col gap-4"
+						className="flex flex-col gap-4 pb-4"
 					>
 						{
 							[...new Array(2)].map((_, index) => (
@@ -145,7 +145,7 @@ export const Testimonials = () => {
 							ease: "linear",
 							repeatType: "loop"
 						}}
-						className="flex flex-col gap-4"
+						className="flex flex-col gap-4 pb-4 "
 					>
 						{
 						[...new Array(2)].map((_, index) => (
@@ -190,7 +190,7 @@ export const Testimonials = () => {
 							ease: "linear",
 							repeatType: "loop"
 						}}
-							className="flex flex-col gap-4"
+							className="flex flex-col gap-4 pb-4"
 					>
 						{
 						[...new Array(2)].map((_, index) => (
